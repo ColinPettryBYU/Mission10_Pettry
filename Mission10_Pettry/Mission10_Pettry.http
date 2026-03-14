@@ -1,0 +1,6 @@
+@Mission10_Pettry_HostAddress = http://localhost:5242
+
+GET {{Mission10_Pettry_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
