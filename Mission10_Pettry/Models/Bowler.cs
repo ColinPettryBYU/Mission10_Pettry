@@ -3,6 +3,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Mission10_Pettry.Models;
 
+// Model representing a bowler in the Bowling League database
 [Table("Bowlers")]
 public class Bowler
 {
@@ -16,6 +17,8 @@ public class Bowler
     public string? BowlerState { get; set; }
     public string? BowlerZip { get; set; }
     public string? BowlerPhoneNumber { get; set; }
+
+    // Foreign key linking bowler to their team
     public int? TeamID { get; set; }
 
     [ForeignKey("TeamID")]

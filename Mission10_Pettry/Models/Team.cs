@@ -3,6 +3,7 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Mission10_Pettry.Models;
 
+// Model representing a bowling team
 [Table("Teams")]
 public class Team
 {

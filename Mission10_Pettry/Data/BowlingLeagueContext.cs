@@ -3,6 +3,7 @@ using Mission10_Pettry.Models;
 
 namespace Mission10_Pettry.Data;
 
+// EF Core database context for the Bowling League SQLite database
 public class BowlingLeagueContext : DbContext
 {
     public BowlingLeagueContext(DbContextOptions<BowlingLeagueContext> options)

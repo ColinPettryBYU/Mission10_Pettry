@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 
+// TypeScript interface matching the API response shape
 interface Bowler {
   bowlerID: number;
   bowlerFirstName: string;
@@ -13,9 +14,11 @@ interface Bowler {
   bowlerPhoneNumber: string;
 }
 
+// Component that fetches and displays bowler data in a table
 function BowlerTable() {
   const [bowlers, setBowlers] = useState<Bowler[]>([]);
 
+  // Fetch bowler data from the API on component load
   useEffect(() => {
     fetch('http://localhost:5242/api/bowler')
       .then((res) => res.json())
@@ -23,6 +26,7 @@ function BowlerTable() {
       .catch((err) => console.error('Failed to fetch bowlers:', err));
   }, []);
 
+  // Combines first, middle initial, and last name into a single string
   const formatName = (b: Bowler) => {
     const parts = [b.bowlerFirstName, b.bowlerMiddleInit, b.bowlerLastName].filter(Boolean);
     return parts.join(' ');

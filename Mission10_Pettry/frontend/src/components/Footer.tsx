@@ -1,3 +1,4 @@
+// Footer component with copyright info
 function Footer() {
   return (
     <footer
